@@ -1,0 +1,16 @@
+warehouse,carrier,shipments,on_time_pct,avg_lead_days,avg_freight_per_kg,rank
+"Aspen-OSD, Port Elizabeth, SA",Air,81,100.0,74.2,34.19,1
+"BMS Meymac, France",Air,89,100.0,90.4,21.56,2
+"Trinity Biotech, Plc",Air,383,99.7,100.5,60.73,3
+Chembio Diagnostics Sys. Inc.,Air,119,99.2,98.5,18.74,4
+ABBVIE (Abbott) Logis. UK,Air,150,98.7,138.2,16.77,5
+"Aurobindo Unit III, India",Unknown,141,97.9,,5.09,6
+"MSD, Haarlem, NL",Air,90,97.8,138.8,13.51,7
+"KHB Test Kit Facility, Shanghai China",Air,70,97.1,95.4,32.88,8
+"Standard Diagnostics, Korea",Air,98,95.9,100.4,24.02,9
+ABBVIE Ludwigshafen Germany,Air,285,94.0,116.3,19.34,10
+Inverness Japan,Air,319,92.8,92.8,35.29,11
+Mylan (formerly Matrix) Nashik,Air Charter,164,91.5,,40.93,12
+"Strides, Bangalore, India.",Air Charter,55,89.1,64.0,490.2,13
+Hetero Unit III Hyderabad IN,Air Charter,70,88.6,107.6,8.22,14
+Hetero Unit III Hyderabad IN,Air,417,87.8,128.3,14.48,15

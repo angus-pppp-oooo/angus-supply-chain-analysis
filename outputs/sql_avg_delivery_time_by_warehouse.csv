@@ -1,0 +1,9 @@
+warehouse,shipments,avg_lead_days,avg_vs_schedule_days,on_time_pct
+"Aurobindo Unit III, India",799,133.8,1.8,88.2
+"Cipla, Goa, India",173,130.8,4.4,85.5
+Mylan (formerly Matrix) Nashik,317,130.7,-0.6,99.4
+Hetero Unit III Hyderabad IN,265,130.5,-0.2,99.6
+ABBVIE Ludwigshafen Germany,246,113.7,-1.3,99.2
+"Alere Medical Co., Ltd.",478,110.3,1.6,84.1
+"Trinity Biotech, Plc",349,100.8,0.1,99.7
+Inverness Japan,278,92.5,-0.5,91.7

@@ -1,0 +1,154 @@
+Loaded 10,324 rows x 33 cols
+
+=== CLEANING REPORT ===
+Rows in: 10,324
+PO-sent date missing/not captured : 5,732
+Freight resolved via ASN/DN cross-ref, incl-in-price, invoiced-sep : 2,445 / 1,442 / 239
+Usable freight cost values : 8,538
+Anomalies -> delivered-before-order: 5, impossible 0-2 day international: 361, negative cost: 0, zero/neg line value: 17
+
+=== OPERATIONAL KPIs (anomalies excluded) ===
+Overall on-time delivery rate: 88.1%  (late: 11.9%)
+
+-- by warehouse --
+                                shipments  on_time_pct  avg_lead_days  med_lead_days  avg_freight  avg_freight_per_kg  avg_delay_when_late
+manufacturing_site                                                                                                                        
+Aurobindo Unit III, India            2915        85.42         133.79          121.0     11991.31               32.64                23.28
+Cipla, Goa, India                     660        84.24         130.80          122.0     14464.02               13.80                21.58
+Mylan (formerly Matrix) Nashik       1397        84.90         130.68          127.0     14680.01               29.77                23.49
+Hetero Unit III Hyderabad IN          839        84.62         130.55          132.0     16638.53               17.06                21.93
+ABBVIE (Abbott) Logis. UK             197        97.97         122.19          112.0      7430.68               16.59                14.25
+Strides, Bangalore, India.            540        82.41         120.48          116.0     13564.36               59.06                20.32
+ABBVIE Ludwigshafen Germany           354        92.94         113.65          105.0      7162.14               17.06                18.40
+Alere Medical Co., Ltd.               481        84.20         110.30          103.0     18630.28               34.94                12.70
+Trinity Biotech, Plc                  405        99.75         100.77           78.0      7360.77               58.03                43.00
+Inverness Japan                       344        93.31          92.53           79.0     10602.59               33.76                11.96
+
+-- by carrier --
+               shipments  on_time_pct  avg_lead_days  med_lead_days  avg_freight  avg_freight_per_kg  avg_delay_when_late
+shipment_mode                                                                                                            
+Ocean                371        82.48         176.87          167.0     12653.40               18.36                39.89
+Air                 6111        90.39         111.08           99.0     11650.74               27.99                23.30
+Truck               2476        81.62          99.16           51.0     12527.80               12.03                17.59
+Air Charter          650        88.46          80.94           64.0     23966.50              124.84                12.79
+
+-- by region --
+               shipments  on_time_pct  avg_lead_days  med_lead_days  avg_freight  avg_freight_per_kg  avg_delay_when_late
+country                                                                                                                  
+Zimbabwe             538        85.69         140.79          113.0     15039.03                8.65                15.56
+South Africa        1042        88.96         129.49          108.0      8454.16               35.52                40.30
+Vietnam              688        99.13         126.07          127.0      6991.58               16.96                20.67
+Côte d'Ivoire       1083        87.63         126.06          103.0     10436.01               20.84                15.19
+Congo, DRC           333        75.08         125.07          108.0      9323.53               26.61                65.59
+Rwanda               430        91.40         119.79           98.0     16692.28               25.92                16.43
+Mozambique           631        81.62         117.09          109.5     10139.52                5.62                20.99
+Haiti                654        90.52         114.20          105.0     18891.66               28.71                12.44
+Zambia               683        84.19         112.83           89.0     13505.66                7.41                16.11
+Tanzania             519        87.28         109.43           92.0     11676.00               12.31                20.83
+Nigeria             1194        88.11          93.93           86.0     19344.90               99.00                14.74
+Uganda               779        87.42          87.32           71.0     12081.96               29.00                11.91
+
+-- by route --
+                        shipments  on_time_pct  avg_lead_days  med_lead_days  avg_freight  avg_freight_per_kg  avg_delay_when_late
+route                                                                                                                             
+India -> South Africa         626        82.91         160.65          162.0      8507.30               37.01                41.33
+India -> Congo, DRC           232        64.66         143.90          139.0     10099.59               27.76                66.16
+India -> Mozambique           456        76.32         132.27          136.0     10003.45                4.04                20.74
+India -> Rwanda               316        89.24         131.84          106.5     16087.00               26.61                13.74
+India -> Vietnam              564        99.11         128.14          127.0      7592.43               13.95                15.80
+India -> Nigeria              880        90.34         125.10           72.5     19690.36              126.13                13.34
+India -> Haiti                458        87.55         123.89          127.5     24435.23               16.22                12.35
+India -> Côte d'Ivoire        755        82.78         121.26          115.0     11255.02               10.32                15.27
+India -> Tanzania             321        81.93          91.11           82.0     11712.90                4.48                21.47
+India -> Zambia               520        82.31          88.14           61.0     13174.16                6.44                17.72
+India -> Uganda               617        85.25          88.03           77.0     14084.72               31.51                11.38
+India -> Zimbabwe             445        83.37          81.85           78.0     14456.50                7.93                15.41
+
+=== BOTTLENECKS ===
+Slowest warehouse: Aurobindo Unit III, India (134d avg lead = 1.1x the rest)
+Most expensive warehouse ($/kg): Strides, Bangalore, India. ($59.06/kg)
+Least reliable warehouse: Strides, Bangalore, India. (82.4% on-time)
+Most reliable carrier: Air (90.4% on-time)
+Costliest carrier: Air Charter ($124.84/kg)
+Worst route (of top-12 volume): India -> Congo, DRC (64.7% on-time)
+Seasonality: worst month 2 (83.9% on-time), best month 4
+                on_time_pct  avg_delay  shipments
+delivery_month                                   
+1                     91.21      26.34        660
+2                     83.90      34.42        851
+3                     88.94      19.45        958
+4                     91.91      13.08        878
+5                     86.15      20.05        823
+6                     88.12      23.14        901
+7                     87.79      13.86        860
+8                     85.81      22.96        860
+9                     89.65      23.25        860
+10                    87.60      20.05        855
+11                    88.87      20.56        773
+12                    87.48      13.29        679
+
+Saved 5 charts to /Users/anguswilliams/angus-supply-chain-analysis/outputs/
+
+=== SQL QUERIES (sqlite3 on supply_chain.db) ===
+
+-- avg_delivery_time_by_warehouse --
+                     warehouse  shipments  avg_lead_days  avg_vs_schedule_days  on_time_pct
+     Aurobindo Unit III, India        799          133.8                   1.8         88.2
+             Cipla, Goa, India        173          130.8                   4.4         85.5
+Mylan (formerly Matrix) Nashik        317          130.7                  -0.6         99.4
+  Hetero Unit III Hyderabad IN        265          130.5                  -0.2         99.6
+   ABBVIE Ludwigshafen Germany        246          113.7                  -1.3         99.2
+       Alere Medical Co., Ltd.        478          110.3                   1.6         84.1
+          Trinity Biotech, Plc        349          100.8                   0.1         99.7
+               Inverness Japan        278           92.5                  -0.5         91.7
+
+-- late_shipments --
+   id      country                      warehouse carrier scheduled_delivery_date delivered_to_client_date  days_late  freight_cost_usd
+14542 South Africa      Aurobindo Unit III, India     Air              2010-08-24               2011-03-04        192               NaN
+82595   Congo, DRC   Hetero Unit III Hyderabad IN     Air              2013-08-27               2014-02-08        165          20499.33
+82596   Congo, DRC   Hetero Unit III Hyderabad IN     Air              2013-08-27               2014-02-08        165          20499.33
+83709   Congo, DRC     Strides, Bangalore, India.     Air              2013-08-27               2014-02-08        165          20499.33
+83710   Congo, DRC Mylan (formerly Matrix) Nashik     Air              2013-08-27               2014-02-08        165          20499.33
+84842   Congo, DRC Mylan (formerly Matrix) Nashik     Air              2013-08-27               2014-02-08        165          20499.33
+85386   Congo, DRC Mylan (formerly Matrix) Nashik     Air              2013-08-27               2014-02-08        165          20499.33
+85387   Congo, DRC   Hetero Unit III Hyderabad IN     Air              2013-08-27               2014-02-08        165          20499.33
+86592   Congo, DRC      Aurobindo Unit III, India     Air              2013-08-27               2014-02-08        165          20499.33
+83711   Congo, DRC   Hetero Unit III Hyderabad IN     Air              2013-08-28               2014-02-08        164          20499.33
+83712   Congo, DRC     Strides, Bangalore, India.     Air              2013-08-28               2014-02-08        164          20499.33
+84279   Congo, DRC Mylan (formerly Matrix) Nashik     Air              2013-08-28               2014-02-08        164          20499.33
+
+-- cost_per_shipment_by_route --
+                      route  shipments  avg_freight_usd  avg_freight_per_kg  avg_lead_days
+   Germany -> Côte d'Ivoire         53          12554.0              196.55          129.8
+           India -> Nigeria        742          19690.0              126.13          101.2
+            India -> Guyana        142           4057.0               39.14           67.2
+      India -> South Africa        284           8507.0               37.01          177.4
+   Other/Unknown -> Nigeria        115          11936.0               33.51           97.1
+            India -> Uganda        595          14085.0               31.51           86.1
+        India -> Congo, DRC        209          10100.0               27.76          143.9
+            India -> Rwanda        291          16087.0               26.61          128.6
+         Germany -> Vietnam         70           3757.0               25.44          117.6
+Other/Unknown -> Congo, DRC         56           4383.0               22.70           99.6
+    Other/Unknown -> Uganda         85           1509.0               19.61           85.5
+     Japan -> Côte d'Ivoire         60          13589.0               18.80          113.6
+
+-- performance_ranking_warehouse_carrier --
+                            warehouse     carrier  shipments  on_time_pct  avg_lead_days  avg_freight_per_kg  rank
+        Aspen-OSD, Port Elizabeth, SA         Air         81        100.0           74.2               34.19     1
+                   BMS Meymac, France         Air         89        100.0           90.4               21.56     2
+                 Trinity Biotech, Plc         Air        383         99.7          100.5               60.73     3
+        Chembio Diagnostics Sys. Inc.         Air        119         99.2           98.5               18.74     4
+            ABBVIE (Abbott) Logis. UK         Air        150         98.7          138.2               16.77     5
+            Aurobindo Unit III, India     Unknown        141         97.9            NaN                5.09     6
+                     MSD, Haarlem, NL         Air         90         97.8          138.8               13.51     7
+KHB Test Kit Facility, Shanghai China         Air         70         97.1           95.4               32.88     8
+          Standard Diagnostics, Korea         Air         98         95.9          100.4               24.02     9
+          ABBVIE Ludwigshafen Germany         Air        285         94.0          116.3               19.34    10
+                      Inverness Japan         Air        319         92.8           92.8               35.29    11
+       Mylan (formerly Matrix) Nashik Air Charter        164         91.5            NaN               40.93    12
+
+Database written to /Users/anguswilliams/angus-supply-chain-analysis/sql/supply_chain.db
+
+Wrote /Users/anguswilliams/angus-supply-chain-analysis/management_summary.md
+
+Done.
